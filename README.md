@@ -30,3 +30,7 @@ Start a layer's name with `@` to make it a named layer. Everything after the `@`
 The plugin will not let you export until every named layer follows these rules, and lists the layers to fix.
 
 To use a different prefix, change **Named layer prefix** under **General export settings**. The prefix is saved in the Figma file, so everyone exporting from that file uses the same one.
+
+## License
+
+Proprietary to Pixel Lab. See LICENSE. Bundled third-party code keeps its own licenses.
